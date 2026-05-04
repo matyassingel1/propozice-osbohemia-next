@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[83120,["/propozice-osbohemia-next/_next/static/chunks/0ey871kq_bp0l.js","/propozice-osbohemia-next/_next/static/chunks/0zzoqodfkxm9d.js"],"default"]
+3:I[48033,["/propozice-osbohemia-next/_next/static/chunks/0ey871kq_bp0l.js","/propozice-osbohemia-next/_next/static/chunks/0zzoqodfkxm9d.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"ZbujoqcslYweyckos6Dhn"}
